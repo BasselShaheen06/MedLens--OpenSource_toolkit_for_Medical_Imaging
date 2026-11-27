@@ -17,8 +17,8 @@ An **organ classification model** built using **LeNet architecture** to identify
 ### 🧬 [NOPIS](https://github.com/BasselShaheen06/Research_Proposal)
 A **research proposal** for a new **imaging modality** that aims to improve anatomical visualization in medical imaging.
 
-### 🧪 [MPRViewer](https://github.com/BasselShaheen06/MPR_Viewer)
-A **MRI scan viewer** for **NIFTI files**, featuring various diagnostic tools and a simple, clean user interface.
+### 🧪 [MLenz](https://github.com/BasselShaheen06/MLenz)
+A **multi-planar reconstruction viewer** for **NIfTI and DICOM** volumes: three synchronized planes, per-plane window/level, freehand annotation and a 3D volume panel.
 
 ### 🖼️ [MediPixel](https://github.com/BasselShaheen06/MediPixel)
 An **image processing application** that allows denoising, adding artificial noise, and adjusting various parameters like resolution and field of view.
@@ -114,25 +114,26 @@ A **research proposal** for a novel imaging modality, aiming to revolutionize th
 #### Getting Started:
 This project is in the form of a proposal document that outlines a new imaging technique.
 
-### 🧪 [MPRViewer](MPRViewer)
+### 🧪 [MLenz](MLenz)
 
-A viewer tool to interact with **MRI NIFTI files**, providing essential diagnostic tools for medical professionals.
+A viewer for **NIfTI and DICOM** volumes: three synchronized MPR planes with draggable crosshairs, per-plane window/level, freehand annotation and a VTK 3D panel.
 
 #### Features:
-- Window leveling for MRI images
-- Interactive scroll through 3D data
-- Clean, simple UI
+- Axial, coronal and sagittal planes, synchronized
+- Independent window/level and colormap per plane
+- 3D volume rendering beside the slices
+- Freehand annotation and PNG export
 
 #### Getting Started:
-1. Navigate to `MPRViewer` directory.
+1. Navigate to the `MLenz` directory.
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
-3. Open and view your MRI scan:
+3. Launch the viewer:
    ```bash
-   python MPR_Viewer.py  --make sure to load a nifti file
+   python main.py
    ```
 
 ### 🖼️ [MediPixel](MediPixel)
