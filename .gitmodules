@@ -1,6 +1,6 @@
-[submodule "MPRViewer"]
-	path = MPRViewer
-	url = https://github.com/BasselShaheen06/MPR_Viewer.git
+[submodule "MLenz"]
+	path = MLenz
+	url = https://github.com/BasselShaheen06/MLenz.git
 [submodule "OrgoVision"]
 	path = OrgoVision
 	url = https://github.com/BasselShaheen06/OrgoVision.git
